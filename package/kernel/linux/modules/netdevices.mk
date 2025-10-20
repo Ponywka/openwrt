@@ -510,6 +510,24 @@ endef
 $(eval $(call KernelPackage,phy-airoha-en8811h))
 
 
+define KernelPackage/phy-airoha-en8811h-alt
+  SUBMENU:=$(NETWORK_DEVICES_MENU)
+  TITLE:=Airoha EN8811H 2.5G Ethernet PHY (Alternative)
+  DEPENDS:=+kmod-libphy
+  KCONFIG:=CONFIG_AIROHA_EN8811H_PHY \
+	CONFIG_AIROHA_EN8811H_PHY_DEBUGFS=y
+  FILES:= \
+   $(LINUX_DIR)/drivers/net/phy/air_en8811.ko
+  AUTOLOAD:=$(call AutoLoad,18,air_en8811,1)
+endef
+
+define KernelPackage/phy-airoha-en8811h-alt/description
+  Kernel modules for Airoha EN8811H 2.5G Ethernet PHY
+endef
+
+$(eval $(call KernelPackage,phy-airoha-en8811h-alt))
+
+
 define KernelPackage/phy-aquantia
   SUBMENU:=$(NETWORK_DEVICES_MENU)
   TITLE:=Aquantia Ethernet PHYs
