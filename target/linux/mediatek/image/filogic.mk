@@ -1146,7 +1146,7 @@ define Device/keenetic_kn-1012
   DEVICE_DTS := mt7981b-keenetic-kn-1012
   DEVICE_DTS_DIR := ../dts
   DEVICE_PACKAGES := kmod-mt7915e kmod-mt7981-firmware mt7981-wo-firmware \
-	kmod-usb3 kmod-phy-airoha-en8811h-alt kmod-sfp
+	kmod-usb3 kmod-phy-airoha-en8811h kmod-sfp
   UBINIZE_OPTS := -E 5
   BLOCKSIZE := 128k
   PAGESIZE := 2048
